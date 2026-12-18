@@ -1,4 +1,4 @@
 return {
-    key = "aY6waaoflnOo",
+    key = "bmVwCwT0cuZZ",
     botLink = "https://t.me/keyrb_bot"
 }
